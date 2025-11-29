@@ -1,0 +1,29 @@
+{
+    "books": [
+        {
+            "id": "B-BWCD9",
+            "title": "Python Programming",
+            "author": "Guido van Rossum",
+            "total_copies": 4,
+            "available_copies": 4,
+            "added_on": "2025-11-28 18:02:46"
+        },
+        {
+            "id": "B-97TDF",
+            "title": "Code of the Last Horizon",
+            "author": "Desai",
+            "total_copies": 7,
+            "available_copies": 7,
+            "added_on": "2025-11-29 14:33:55"
+        },
+        {
+            "id": "B-IR20B",
+            "title": "Shadows Beneath the Lantern",
+            "author": "Kavya R. Iyer",
+            "total_copies": 10,
+            "available_copies": 10,
+            "added_on": "2025-11-29 14:34:34"
+        }
+    ],
+    "members": []
+}
